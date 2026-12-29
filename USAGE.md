@@ -716,10 +716,10 @@ copilot plugin marketplace add bikemeardsley/thicken
 copilot plugin install thicken@thicken
 ```
 
-### Cursor, Windsurf, Cline and other MCP clients
+### Cursor / Grok Build, Windsurf, Cline and other MCP clients
 
-Add the server under `mcpServers` in the client's MCP settings (Cursor:
-`~/.cursor/mcp.json`):
+Add the server under `mcpServers` in the client's MCP settings (Cursor / Grok
+Build: `~/.cursor/mcp.json`):
 
 ```json
 {
@@ -746,8 +746,8 @@ gemini extensions install https://github.com/bikemeardsley/thicken
 
 ### As an Agent Skill
 
-For agents that read `SKILL.md` (Cline, Cursor, Copilot, Goose, OpenCode,
-Amp, Zed and more):
+For agents that read `SKILL.md` (Cline, Cursor / Grok Build, Copilot, Goose,
+OpenCode, Amp, Zed and more):
 
 ```sh
 npx skills add bikemeardsley/thicken
